@@ -30,7 +30,7 @@ Ru-Direct — набор автоматически обновляемых пр�
 | Клиент | Ядро | Профиль |
 | --- | --- | --- |
 | INCY | Xray-core | [routing-ru.json](./routing-ru.json) |
-| Throne | sing-box | [routing-throne.json](./routing-throne.json) |
+| Throne | sing-box | [routing-ru-throne.json](./routing-ru-throne.json) |
 
 ## Принцип маршрутизации
 
@@ -67,7 +67,7 @@ https://raw.githubusercontent.com/creator706/incy-routing-ru/main/routing-ru.jso
 
 Профиль использует нативный формат маршрутизации Throne.
 
-1. Скачать файл routing-throne.json.
+1. Скачать файл routing-ru-throne.json.
 2. Открыть настройки маршрутизации Throne.
 3. Импортировать профиль.
 4. Активировать Ru-Direct.
@@ -75,7 +75,7 @@ https://raw.githubusercontent.com/creator706/incy-routing-ru/main/routing-ru.jso
 Ссылка на профиль:
 
 ```text
-https://raw.githubusercontent.com/creator706/incy-routing-ru/main/routing-throne.json
+https://raw.githubusercontent.com/creator706/incy-routing-ru/main/routing-ru-throne.json
 ```
 
 Интеграция маршрутизации Throne с подписками 3x-ui
