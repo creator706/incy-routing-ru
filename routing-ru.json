@@ -19,7 +19,11 @@
         "geosite:category-ru",
         "regexp:.*\\.ru$",
         "regexp:.*\\.su$",
-        "regexp:.*\\.xn--p1ai$"
+        "regexp:.*\\.xn--p1ai$",
+        "domain:bitrix.info",
+        "domain:ozonusercontent.com",
+        "domain:yandex.net",
+        "domain:showip.net"
     ],
     "ProxySites": [],
     "BlockSites": [
