@@ -1,6 +1,6 @@
 {
-    "Name": "Ru-Direct",
-    "description": "Based on IT-Club Routing Profile",
+    "Name": "Ru-Direct INCY",
+    "description": "Based on IT-Club Routing Profile and Throne base profile Bypass-Russia",
     "GlobalProxy": "true",
     "RemoteDNSType": "DoH",
     "RemoteDNSDomain": "https://cloudflare-dns.com/dns-query",
